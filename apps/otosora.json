@@ -4,37 +4,43 @@
   "name": "Otosora",
   "packageName": "com.shicomp.otosora",
   "latest": {
-    "version": "0.8.8",
-    "tag": "otosora-v0.8.8",
-    "title": "otosora v0.8.8",
-    "notes": "# Otosora 0.8.8\n\n## Windows\n- When Windows Smart App Control is on, Otosora no longer tries to update itself. Smart App Control refuses to start any Otosora file downloaded from the internet, because Otosora isn't code-signed yet, so the update would leave an app that won't open. The update notice now says so. To update, turn Smart App Control off in Windows Security, under App & browser control.\n",
-    "publishedAt": "2026-11-09T16:28:04Z",
-    "pageUrl": "https://github.com/Irana06/shicomp-apps/releases/tag/otosora-v0.8.8",
+    "version": "0.8.10",
+    "tag": "otosora-v0.8.10",
+    "title": "otosora v0.8.10",
+    "notes": "# Otosora 0.8.10\r\n\r\n## Voice\r\n- Ask Google Assistant to \"play <song, artist or genre> on Otosora\" (in Indonesian: \"putar <judul> di Otosora\"). Otosora searches Stream for it and plays the results from the top, without opening the app or typing.\r\n- \"Play music on Otosora\" with nothing after it resumes what you were listening to.\r\n\r\n## Headphones\r\n- Pressing the headphone button three times goes back to the previous song again. It used to restart the current song once it had played for a few seconds, which looked like nothing happened. The back button on screen still restarts the song first.\r\n\r\n## Note\r\n- 0.8.9 was never published, so its changes arrive here. There is no Linux download for this version; Linux keeps 0.8.8 until the next one.\r\n",
+    "publishedAt": "2026-11-29T17:18:41Z",
+    "pageUrl": "https://github.com/Irana06/shicomp-apps/releases/tag/otosora-v0.8.10",
     "apks": [
       {
         "abi": "arm64-v8a",
-        "name": "otosora-v0.8.8-arm64-v8a.apk",
-        "url": "https://github.com/Irana06/shicomp-apps/releases/download/otosora-v0.8.8/otosora-v0.8.8-arm64-v8a.apk",
-        "size": 75151071,
-        "sha256": "762e9c3fd8a36a84b5c57e833974751a75bcb2390327de7419659060860d3ffd"
+        "name": "otosora-v0.8.10-arm64-v8a.apk",
+        "url": "https://github.com/Irana06/shicomp-apps/releases/download/otosora-v0.8.10/otosora-v0.8.10-arm64-v8a.apk",
+        "size": 75155215,
+        "sha256": "2bb1f4349b08104c8ce4fb16ed553973b901101987fa4fd453616be08b3d2a6a"
       },
       {
         "abi": "armeabi-v7a",
-        "name": "otosora-v0.8.8-armeabi-v7a.apk",
-        "url": "https://github.com/Irana06/shicomp-apps/releases/download/otosora-v0.8.8/otosora-v0.8.8-armeabi-v7a.apk",
-        "size": 68180349,
-        "sha256": "971c150a6011e6a0f334749987c41c62c83aaf87a3d7fff3638d20dff6794526"
+        "name": "otosora-v0.8.10-armeabi-v7a.apk",
+        "url": "https://github.com/Irana06/shicomp-apps/releases/download/otosora-v0.8.10/otosora-v0.8.10-armeabi-v7a.apk",
+        "size": 68179137,
+        "sha256": "a657f93e85adbd39da4a529b074baab26e2b534f9b63e0f411f93d74e4a1ee0a"
       },
       {
         "abi": "x86_64",
-        "name": "otosora-v0.8.8-x86_64.apk",
-        "url": "https://github.com/Irana06/shicomp-apps/releases/download/otosora-v0.8.8/otosora-v0.8.8-x86_64.apk",
-        "size": 78386878,
-        "sha256": "adb284830b96c0f288fdf3ef82f6c35b7314925d2bc80d3efb3dd689cf195a38"
+        "name": "otosora-v0.8.10-x86_64.apk",
+        "url": "https://github.com/Irana06/shicomp-apps/releases/download/otosora-v0.8.10/otosora-v0.8.10-x86_64.apk",
+        "size": 78388666,
+        "sha256": "f9633a9a36633d9b19b2af06fab17e7386ac22e231b7f569292668794a2149a5"
       }
     ]
   },
   "history": [
+    {
+      "version": "0.8.10",
+      "tag": "otosora-v0.8.10",
+      "publishedAt": "2026-11-29T17:18:41Z",
+      "pageUrl": "https://github.com/Irana06/shicomp-apps/releases/tag/otosora-v0.8.10"
+    },
     {
       "version": "0.8.8",
       "tag": "otosora-v0.8.8",
@@ -148,12 +154,6 @@
       "tag": "otosora-v0.2.1",
       "publishedAt": "2026-10-18T04:34:50Z",
       "pageUrl": "https://github.com/Irana06/shicomp-apps/releases/tag/otosora-v0.2.1"
-    },
-    {
-      "version": "0.2.0",
-      "tag": "otosora-v0.2.0",
-      "publishedAt": "2026-10-18T03:25:43Z",
-      "pageUrl": "https://github.com/Irana06/shicomp-apps/releases/tag/otosora-v0.2.0"
     }
   ]
 }
